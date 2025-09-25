@@ -15,6 +15,53 @@
     <br><br>
     <label>El resultado es kilometros es:</label>
     <input type="text" id="cajakilometros" disabled>
+    <!--..................calcula de IMC (indice de masa corporal).................................................-->
+
+    <h1>Calculadora de IMC</h1>
+
+<label>Ingresa tu peso en kilogramos:</label>
+<input type="text" id="cajapeso">
+<br><br>
+
+<label>Ingresa tu altura en metros:</label>
+<input type="text" id="cajaaltura">
+<br><br>
+
+<button type="button" onclick="calcularIMC();">Calcular IMC</button>
+<br><br>
+
+<label>Tu IMC es:</label>
+<input type="text" id="resultadoIMC" disabled>
+<br><br>
+
+<label>Clasificación:</label>
+<input type="text" id="clasificacionIMC" disabled>
+
+<script src="codigo.js"></script>
+<!--temperatura.............-->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Conversor de Temperatura</title>
+</head>
+<body>
+  <h2>Conversor de Temperatura</h2>
+
+  <input type="text" id="temp" placeholder="Ingresa la temperatura">
+  <br><br>
+
+  <button onclick="celsiusAFahrenheit()">Celsius a Fahrenheit</button>
+  <button onclick="fahrenheitACelsius()">Fahrenheit a Celsius</button>
+  <br><br>
+
+  <p>Resultado: <span id="resultado"></span></p>
+
+  <script src="codigo.js"></script>
+</body>
+</html>
+
+
 
 </body>
 </html>
